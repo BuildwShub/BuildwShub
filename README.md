@@ -1,4 +1,4 @@
-<a href="https://shubham-kanauji-pm.vercel.app"><img src="assets/banner.svg" alt="Shubham, the series. Product Manager, AI products, 0 to 1." width="100%"></a>
+<a href="https://shubham-kanauji-pm.vercel.app"><img src="assets/banner.svg" alt="Shubham, the series. Technical Program Manager, product explorer." width="100%"></a>
 
 <p align="center">
   <a href="https://shubham-kanauji-pm.vercel.app"><b>▶ Watch the portfolio</b></a> &nbsp;·&nbsp;
@@ -7,7 +7,7 @@
   <a href="mailto:shub.ds.ai@gmail.com">Email</a>
 </p>
 
-<p align="center">I turn messy problems into shipped products, across AI, ML evaluation and 0→1 delivery.</p>
+<p align="center">Technical Program Manager with 6+ years leading AI, ML evaluation and data programs, with a sharp product instinct.</p>
 
 <img src="assets/h-recap.svg" alt="Previously on Shubham" width="100%">
 
@@ -36,18 +36,20 @@
 
 | Season | Role | Where | Aired |
 |:--:|:--|:--|:--|
-| **03** | Product Lead, Google Shopping | HCLTech (Google Onsite) | Apr 2025 – Apr 2026 |
-| **02** | Program Lead, DfE | AECOM | Sep 2022 – Apr 2025 |
-| **01** | Product Manager, AI Product (Contract) | The Call Centre Doctor | May 2020 – Aug 2022 |
+| **03** | Program Lead, Google Shopping | HCLTech (Google Onsite) | Apr 2025 – Present |
+| **02** | PMO Lead, DfE | AECOM | Sep 2022 – Apr 2025 |
+| **01** | Technical Program Manager (Contract) | The Call Centre Doctor | May 2020 – Aug 2022 |
 
 <img src="assets/h-cast.svg" alt="Cast and crew" width="100%">
 
 | Playing | The crew |
 |:--|:--|
-| **Product** | Strategy, 0→1, roadmapping, PRDs, RICE, GTM |
-| **Research** | User interviews, journey mapping, prototyping, A/B testing |
-| **Data** | SQL, Python, BigQuery, Power BI, Tableau, Google Analytics |
-| **AI** | LLMs, RAG, agentic AI, prompt engineering, MCP |
+| **Program Management** | Delivery Planning, Roadmapping, RAID & Risk Management, Incident Management, Stakeholder Management, Vendor Management, Release Planning, UAT, Agile / Scrum, Kanban |
+| **AI** | LLMs, Human-in-the-loop ML Evaluation, RAG, Agentic AI, Prompt Engineering |
+| **Technical** | Python, SQL, PostgreSQL, MongoDB, BigQuery, AWS, VBA, TypeScript, React, Angular, REST APIs, Git, CI/CD |
+| **Analytics** | Power BI, Looker Studio, Tableau, Google Analytics, Mixpanel |
+| **Tools** | Jira, Confluence, Asana, Trello, Figma, Excel |
+| **Product Side** | User Interviews, Customer Discovery, Prototyping, Wireframing, A/B Testing, RICE & MoSCoW |
 
 <img src="assets/h-awards.svg" alt="Certifications" width="100%">
 
@@ -63,4 +65,4 @@
 
 <p align="center"><sub>Education: Executive PG Programme in Data Science &amp; AI, IIIT Bangalore (2025–2027, expected) · B.Tech, GGSIPU (2016–2020)</sub></p>
 
-<a href="mailto:shub.ds.ai@gmail.com"><img src="assets/footer.svg" alt="To be continued. Open to product roles." width="100%"></a>
+<a href="mailto:shub.ds.ai@gmail.com"><img src="assets/footer.svg" alt="To be continued. Open to TPM and product roles." width="100%"></a>
