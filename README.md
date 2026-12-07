@@ -9,6 +9,18 @@
 
 <p align="center">Technical Program Manager with 6+ years leading AI, ML evaluation and data programs, with a sharp product instinct.</p>
 
+<img src="assets/h-delivery.svg" alt="AI and ML program delivery" width="100%">
+
+| Area | Evidence |
+|:--|:--|
+| **AI and ML program delivery** | Google Shopping ML evaluation program across 3 vendor organizations; Evals data fed into a 5.3% model improvement |
+| **ML lifecycle: experiment to production** | [Promise Keeper](https://github.com/BuildwShub/Promise-Keeper): test set, launch gate, three prompt versions, deployed. 6-feature AI MVP to production in 10 weeks |
+| **Business needs to requirements** | 70+ engineering-ready user stories, KPIs and business rules |
+| **Data, APIs, pipelines and cloud** | Pipeline downtime down 30%. SQL, BigQuery, REST APIs, Git, CI/CD, AWS |
+| **Executive reporting** | Program health and risks to senior stakeholders; VP-level backing for a data-quality fix |
+| **Agile and stakeholder alignment** | Scrum, Kanban, RAID, release planning; cycle time down 30% across 20+ releases |
+| **Hands-on ML** | CNN, LSTM, ensembles, imbalanced data and clustering (see Machine Learning below) |
+
 <img src="assets/h-recap.svg" alt="Previously on Shubham" width="100%">
 
 <img src="assets/recap.svg" alt="Invoice match 72 to 94 percent, 1,700 plus customers, 0 to 1 at 95 percent on time, 5.3 percent model improvement" width="100%">
