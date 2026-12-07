@@ -23,20 +23,18 @@
 
 <img src="assets/h-recap.svg" alt="Previously on Shubham" width="100%">
 
-<img src="assets/recap.svg" alt="Invoice match 72 to 94 percent, 1,700 plus customers, 0 to 1 at 95 percent on time, 5.3 percent model improvement" width="100%">
-
-<img src="assets/h-seasons.svg" alt="The seasons" width="100%">
-
-<p align="center">
-  <a href="https://github.com/BuildwShub/Promise-Keeper"><img src="assets/s01.svg" alt="Promise Keeper" width="24%"></a>
-  <a href="https://github.com/BuildwShub/ZyScorpX-Viral-Clipper"><img src="assets/s02.svg" alt="Viral Clipper" width="24%"></a>
-  <a href="https://github.com/BuildwShub/nyc-yellow-taxi-eda-2023"><img src="assets/s03.svg" alt="NYC Taxi analysis" width="24%"></a>
-  <a href="https://github.com/BuildwShub/Diagnostic-Healthcare---Dashboard"><img src="assets/s04.svg" alt="Healthcare dashboard" width="24%"></a>
-</p>
-
-<p align="center"><sub>Select a poster to open the code. Promise Keeper is also <a href="https://promise-keeper-omega.vercel.app">live</a> (access by request).</sub></p>
+<img src="assets/recap.svg" alt="Pipeline downtime down 30 percent, 5.3 percent model improvement, 1,700 plus customers, invoice match 72 to 94 percent" width="100%">
 
 <img src="assets/h-lab.svg" alt="Machine learning" width="100%">
+
+<p align="center">
+  <a href="https://github.com/BuildwShub/Pneumonia-Detection-CNN"><img src="assets/m01.svg" alt="Pneumonia detection CNN, 93.5 percent test accuracy" width="24%"></a>
+  <a href="https://github.com/BuildwShub/RNN-vs-LSTM-Text-Classification"><img src="assets/m02.svg" alt="RNN vs LSTM, 80.2 percent on IMDB" width="24%"></a>
+  <a href="https://github.com/BuildwShub/Online-Payment-Risk-Analysis"><img src="assets/m03.svg" alt="Payment risk, caught 7 of 7 failed payments" width="24%"></a>
+  <a href="https://github.com/BuildwShub/Ensemble-Learning-Quality-Prediction"><img src="assets/m04.svg" alt="Ensemble learning, 97.9 percent with XGBoost" width="24%"></a>
+</p>
+
+<p align="center"><sub>10 machine learning repositories, each with outputs and limits written up.</sub></p>
 
 | Project | Method | Result |
 |:--|:--|:--|
@@ -50,6 +48,17 @@
 | [Hyperparameter tuning](https://github.com/BuildwShub/Hyperparameter-Tuning-Wine) | Grid and random search | SVM 38.9% to 100% |
 | [Credit card fraud](https://github.com/BuildwShub/Credit-Card-Fraud-Detection) | Imbalanced data | Recall doubled to 50% |
 | [Diabetes progression](https://github.com/BuildwShub/Diabetes-Progression-Regression) | Linear regression | R² 0.46 baseline |
+
+<img src="assets/h-seasons.svg" alt="The seasons" width="100%">
+
+<p align="center">
+  <a href="https://github.com/BuildwShub/Promise-Keeper"><img src="assets/s01.svg" alt="Promise Keeper" width="24%"></a>
+  <a href="https://github.com/BuildwShub/ZyScorpX-Viral-Clipper"><img src="assets/s02.svg" alt="Viral Clipper" width="24%"></a>
+  <a href="https://github.com/BuildwShub/nyc-yellow-taxi-eda-2023"><img src="assets/s03.svg" alt="NYC Taxi analysis" width="24%"></a>
+  <a href="https://github.com/BuildwShub/Diagnostic-Healthcare---Dashboard"><img src="assets/s04.svg" alt="Healthcare dashboard" width="24%"></a>
+</p>
+
+<p align="center"><sub>Select a poster to open the code. Promise Keeper is also <a href="https://promise-keeper-omega.vercel.app">live</a> (access by request).</sub></p>
 
 <img src="assets/h-cases.svg" alt="Case studies" width="100%">
 
