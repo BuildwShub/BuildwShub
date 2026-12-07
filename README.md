@@ -53,7 +53,7 @@
 |:--:|:--|:--|:--|
 | **03** | Program Lead, Google Shopping | HCLTech (Google Onsite) | Apr 2025 – Present |
 | **02** | PMO Lead, DfE | AECOM | Sep 2022 – Apr 2025 |
-| **01** | Technical Program Manager (Contract) | The Call Centre Doctor | May 2020 – Aug 2022 |
+| **01** | Associate Technical Program Manager (Contract) | The Call Centre Doctor | May 2020 – Aug 2022 |
 
 <img src="assets/h-cast.svg" alt="Cast and crew" width="100%">
 
