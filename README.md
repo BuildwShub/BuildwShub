@@ -24,6 +24,21 @@
 
 <p align="center"><sub>Select a poster to open the code. Promise Keeper is also <a href="https://promise-keeper-omega.vercel.app">live</a> (access by request).</sub></p>
 
+<img src="assets/h-lab.svg" alt="Machine learning" width="100%">
+
+| Project | Method | Result |
+|:--|:--|:--|
+| [Pneumonia detection from chest X-rays](https://github.com/BuildwShub/Pneumonia-Detection-CNN) | CNN | 93.5% test accuracy |
+| [RNN vs LSTM text classification](https://github.com/BuildwShub/RNN-vs-LSTM-Text-Classification) | NLP | LSTM 80.2% IMDB, 75.5% Reuters |
+| [Online payment risk](https://github.com/BuildwShub/Online-Payment-Risk-Analysis) | SMOTE, SVM | Caught 7 of 7 failed payments |
+| [Manufacturing quality](https://github.com/BuildwShub/Ensemble-Learning-Quality-Prediction) | XGBoost | 97.9% test accuracy |
+| [Airfoil noise prediction](https://github.com/BuildwShub/Airfoil-Noise-Prediction-ANN) | ANN | R² 0.84 |
+| [Customer churn](https://github.com/BuildwShub/Customer-Churn-Logistic-vs-SVM) | Logistic, SVM | 81.9% recall |
+| [Customer segmentation](https://github.com/BuildwShub/Customer-Segmentation-KMeans) | K-Means | 5 segments |
+| [Hyperparameter tuning](https://github.com/BuildwShub/Hyperparameter-Tuning-Wine) | Grid and random search | SVM 38.9% to 100% |
+| [Credit card fraud](https://github.com/BuildwShub/Credit-Card-Fraud-Detection) | Imbalanced data | Recall doubled to 50% |
+| [Diabetes progression](https://github.com/BuildwShub/Diabetes-Progression-Regression) | Linear regression | R² 0.46 baseline |
+
 <img src="assets/h-cases.svg" alt="Case studies" width="100%">
 
 <p align="center">
