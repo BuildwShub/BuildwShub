@@ -91,7 +91,7 @@
 
 | Issuer | Certification |
 |:--|:--|
-| Anthropic | Claude Certified Architect – Professional |
+| Anthropic | [Claude Certified Architect – Professional](https://www.credly.com/badges/551c20e6-3cc5-44d5-b7d9-5dd60ed7c879/public_url) |
 | Microsoft | [Fabric Data Engineer (DP-700)](https://learn.microsoft.com/en-us/users/ShubhamKanauji-8507/credentials/CA88B9BCBDE2344C) · [Power BI Data Analyst (PL-300)](https://learn.microsoft.com/en-us/users/shubhamkanauji-8507/credentials/5d1bf5f40c3c389d) |
 | McKinsey | [Forward Program](https://www.credly.com/badges/be225f29-3dd9-4a76-bee3-a4685e7c3c15/public_url) |
 | Scrum.org | [Professional Scrum Master I](https://www.credly.com/badges/50b96376-f706-4375-a00d-31631a4511a3/public_url) |
